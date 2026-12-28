@@ -14,7 +14,7 @@ permissions:
 
 jobs:
   test_and_format:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04  # ubuntu-latest is 26.04; Playwright 1.55 cannot install Chromium there
 
     steps:
     - uses: actions/checkout@v4
