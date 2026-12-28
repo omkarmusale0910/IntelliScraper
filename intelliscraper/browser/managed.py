@@ -337,11 +337,11 @@ class ManagedBrowserBackend(BrowserBackend):
 
             // Screen properties
             Object.defineProperty(screen, 'colorDepth', {{
-                get: () => {fingerprint.get("screenResolution", {{}}).get('colorDepth', 24)}
+                get: () => {fingerprint.get("screenResolution", dict()).get('colorDepth', 24)}
             }});
 
             Object.defineProperty(screen, 'pixelDepth', {{
-                get: () => {fingerprint.get("screenResolution", {{}}).get('colorDepth', 24)}
+                get: () => {fingerprint.get("screenResolution", dict()).get('colorDepth', 24)}
             }});
 
             // WebGL (from fingerprint)
